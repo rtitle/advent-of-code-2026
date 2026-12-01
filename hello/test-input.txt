@@ -1,0 +1,12 @@
+foo=bar
+baz=biz
+abcd=efgh
+zyxw=vuts
+this=is
+just=a
+quick=test
+to=see
+if=i
+can=parse
+input=676767676767
+in=go
